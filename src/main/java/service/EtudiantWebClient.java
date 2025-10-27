@@ -5,6 +5,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.Map;
 import org.springframework.web.reactive.function.client.WebClient;
+
 @Service
 public class EtudiantWebClient {
     private final WebClient webClient = WebClient.create("http://localhost:8080");
